@@ -720,10 +720,10 @@ lop@^0.4.2:
     option "~0.2.1"
     underscore "^1.13.1"
 
-mammoth@^1.9.0:
-  version "1.9.0"
-  resolved "https://registry.npmmirror.com/mammoth/-/mammoth-1.9.0.tgz#71e34ca280735275788bfe95e653a058dcab4df2"
-  integrity sha512-F+0NxzankQV9XSUAuVKvkdQK0GbtGGuqVnND9aVf9VSeUA82LQa29GjLqYU6Eez8LHqSJG3eGiDW3224OKdpZg==
+mammoth@^1.12.3:
+  version "1.12.3"
+  resolved "https://registry.yarnpkg.com/mammoth/-/mammoth-1.12.3.tgz#b8d1e923f99410141b319331f3d18734de38df59"
+  integrity sha512-kkv2MrSFk3f/w3uLsz4FG/91LdWp2j+qmp7AjG2v7w2xgX5YDxiaFlaWourXrXtyUR6335+9guyIlPBnhHLvKw==
   dependencies:
     "@xmldom/xmldom" "^0.8.6"
     argparse "~1.0.3"
